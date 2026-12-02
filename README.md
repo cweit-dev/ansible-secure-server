@@ -33,4 +33,4 @@ The playbook is intentionally small and readable. Additional hardening belongs i
 `screenshots/` shows a run of an earlier version of this playbook.
 
 ---
-Carl Weitzel · IT Support Engineer | Identity & Access • Networking • Security · [weitdev.com](https://weitdev.com)
+Carl Weitzel · IT Support | NOC | Cloud Operations · [weitdev.com](https://weitdev.com)
